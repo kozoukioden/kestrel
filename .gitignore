@@ -1,0 +1,40 @@
+# Runtime user data & download history (strictly local per machine - NEVER commit)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+lan_token.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Node dependencies (compiled extension/dist and ui/dist are intentionally tracked for zero-build setup)
+node_modules/
+ui/node_modules/
+extension/node_modules/
+
+# .NET build outputs & binaries
+shell/bin/
+shell/obj/
+shell/NativeHost/bin/
+shell/NativeHost/obj/
+*.exe
+*.dll
+*.pdb
+
+# Temp, logs & partial downloads
+*.log
+*.tmp
+*.part
+*.ytdl
+.env
+.env.*
+.DS_Store
+Thumbs.db
